@@ -1,0 +1,99 @@
+/* Reset*/
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+/* body*/
+body{
+    font-family: Arial, Helvetica, sans-serif;
+    background: #f4f4f4;
+    color: #333;
+    line-height: 1.6;
+}
+/* Hero section*/
+.head{
+    text-align: center;
+    padding: 60px 20px;
+    background: #4f46e5;
+    color: white;
+}
+.head h1{
+    font-size: 2.5rem;
+    margin-bottom: 10px;
+}
+.head p{
+    font-size: 1.1rem;
+}
+/*pricing section*/
+.pricing{
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+    padding: 60px 20px;
+    flex-wrap: wrap;
+}
+/* pricing card*/
+.pricing-card{
+    background-color: rgb(169, 25, 25);
+    width: 300px;
+    padding: 30px;
+    border-radius: 12px;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+    transition: 0.3s;
+}
+/* hover effect*/
+.pricing-card:hover{
+    transform: translate(-10px);
+}
+/* featured?*/
+.featured{
+    border: 3px solid #4f46e5;
+}
+/* badge*/
+.badge{
+    display: inline-block;
+    background-color: #4f46e5;
+    color: white;
+    padding: 5px 12px;
+    border-radius: 20px;
+    font-size: 14px;
+    margin-bottom: 15px;
+}
+/* price*/
+.price{
+    font-size: 2.5rem;
+    color: #4f46e5;
+    margin: 20px 0;
+}
+.price span{
+    font-size: 1rem;
+    color: grey;
+}
+/* features*/
+.features{
+    list-style: none;
+    margin: 20px 0;
+}
+.features li{
+    padding: 10px 0;
+    border-bottom: 1px solid #ddd;
+}
+/*|button*/
+button{
+    margin-top: 20px;
+    padding: 12px 25px;
+    border: none;
+    background-color: #4f46e5;
+    color: white;
+    font-size: 16px;
+    border-radius: 6px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+button:hover{
+    background-color: #3730a3;
+}
+.featured{
+    transform: scale(1);
+}
